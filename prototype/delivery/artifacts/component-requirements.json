@@ -1,0 +1,12 @@
+{
+  "components": [],
+  "usage_by_page": {
+    "index": []
+  },
+  "page_component_requirements": [
+    {
+      "page_id": "index",
+      "required_components": []
+    }
+  ]
+}

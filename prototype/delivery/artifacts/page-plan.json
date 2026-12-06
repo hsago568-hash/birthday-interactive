@@ -1,0 +1,79 @@
+{
+  "plan": {
+    "schema": "compact_v1",
+    "platform": "mobile",
+    "content_language": "zh-CN",
+    "entry_page_id": "index",
+    "pages": [
+      {
+        "page_id": "index",
+        "title": "生日惊喜",
+        "route_path": "/",
+        "task": {
+          "purpose": "保留原生日单页的信封、生日口令、庆祝揭幕、礼物中心及照片/蛋糕/信件弹窗，保留全部原数据和交互，不增加场景、页面或后端。",
+          "content": [
+            "信封开启和生日卡片",
+            "原生日口令键盘与错误反馈",
+            "庆祝揭幕和纸屑",
+            "三个礼物入口与照片/蜡烛/信件弹窗",
+            "原鼠标和触摸粒子效果"
+          ],
+          "surfaces": [
+            "信封开启和生日卡片",
+            "原生日口令键盘与错误反馈",
+            "庆祝揭幕和纸屑",
+            "三个礼物入口与照片/蜡烛/信件弹窗",
+            "原鼠标和触摸粒子效果"
+          ],
+          "states": [
+            "Initial page state. User sees closed envelope with ribbon on pink background. Baseline snapshot for review of Scene1 structure, styling, and initial render.",
+            "Envelope flap rotates, card slides up with Happy Birthday message. Snapshot validates envelope open animation and card appearance.",
+            "User enters Scene2 to unlock with passcode. Shows avatar, keypad, empty indicators. Baseline for Scene2 structure and interaction.",
+            "User entered wrong passcode. Avatar shakes, indicators show error color (pink), emoji changes to 🥺. Snapshot validates error animation and styling.",
+            "Scene3 displays Happy Birthday message with confetti. Button appears after 3s. Snapshot validates reveal content and layout.",
+            "User sees gift hub with 3 gift buttons (Album, Cake, Letter) on pink background. Baseline for Scene4 structure and gift layout.",
+            "Photos modal open showing photo carousel with strings and clips. Validates modal structure, carousel, and lightbox integration.",
+            "Cake modal open with all candles lit. User can click candles or press Space to blow them out. Snapshot validates cake render and initial candle state.",
+            "All candles blown out. Success message appears, confetti fires. Snapshot validates candles-blown state and celebration UI.",
+            "Letter modal open showing typed letter. Validates modal layout, paper pattern, and letter content display."
+          ],
+          "actions": [
+            {
+              "action_id": "open-envelope",
+              "intent": "打开原信封并继续",
+              "observable_result": "保留原isEnvelopeOpen及currentScene转换",
+              "owner": "page"
+            },
+            {
+              "action_id": "enter-passcode",
+              "intent": "保留原口令输入/删除/成功/错误",
+              "observable_result": "保持原校验数据、延时和错误重置逻辑",
+              "owner": "page"
+            },
+            {
+              "action_id": "open-gifts",
+              "intent": "打开原三个礼物弹窗",
+              "observable_result": "保留photos/cake/letter与closeModal状态",
+              "owner": "page"
+            },
+            {
+              "action_id": "gift-interactions",
+              "intent": "照片滚动/灯箱、吹蜡烛、信件打字及快进",
+              "observable_result": "保留原本地事件、动画、延时和数据",
+              "owner": "page"
+            }
+          ]
+        },
+        "source_refs": [
+          "prototype/src/pages/index.page.tsx",
+          "prototype/src/stores/index.store.ts",
+          "prototype/src/snapshots/index.snapshots.json"
+        ]
+      }
+    ],
+    "shared_components": [],
+    "shared_state": []
+  },
+  "input_identity": "legacy-native-compat:7b6fd16d-47a7-5957-9626-3233cef7d5e2:23ffcfbac50aacaf6aca3ec364657d23f90e2f8c64c1201aa6674d974ce7b58e:current",
+  "revision": "ac16afdac95260d49f1a0742d81daaaad8db1c19b2b4089e43fbbbfab2f256d4"
+}

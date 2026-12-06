@@ -1,0 +1,7 @@
+{
+  "visual_direction_raw": "奇想剪贴簿（Whimsical Scrapbook）美学。Feel: 像翻开一本手作手账，每页都有惊喜。Color: 樱花粉#F9C6CF + 暖奶油#FAF0E6 + 星星金#F5C842 + 薄荷#B2EBD2 + 淡紫#D4B8E0。Texture: 纸张纹理、波点布料、条纹布料、贴纸白边描边。Motion: 纸张折叠打开、拍立得摆动、彩纸爆炸、蜡烛火焰flickr、浮动粒子。Layout: 移动端全屏单场景，一次只展示一个场景，沉浸式推进。",
+  "pages_raw": "Scene 1: 信封入场 | Scene 2: 密码锁屏 | Scene 3: 生日祝福爆发 | Scene 4: 礼物盒Hub | Scene 5A: 拍立得相册(Modal) | Scene 5B: 互动生日蛋糕(Modal) | Scene 5C: 手写信展开(Modal)",
+  "navigation_raw": "单向顺序推进：信封→密码→祝福爆发→礼物Hub。礼物Hub三件礼物弹出层可重复访问，可返回Hub。无全局导航栏。",
+  "frozen_structure": "单页应用，所有场景叠放在同一HTML页面，通过CSS display/opacity切换显示。Scene 1-4为全屏场景层（z-index叠加）。Scene 5A/B/C为Modal覆盖层（从底部slide in）。Canvas overlay层（pointer-events: none）覆盖所有层用于粒子效果。场景切换不刷新页面，纯CSS/JS状态机控制。",
+  "wireframe_resource_id": "image-al08"
+}

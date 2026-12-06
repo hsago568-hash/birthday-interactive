@@ -1,0 +1,53 @@
+{
+  "page_id": "index",
+  "stage_id": "M1",
+  "route_path": "/",
+  "title": "生日惊喜",
+  "role": "保留原生日单页的信封、生日口令、庆祝揭幕、礼物中心及照片/蛋糕/信件弹窗，保留全部原数据和交互，不增加场景、页面或后端。",
+  "platform": "mobile",
+  "split_reason": "single_page_entry",
+  "navigation": {
+    "targets": [],
+    "uses_components": []
+  },
+  "sections": [
+    {
+      "section_id": "s1",
+      "title": "信封开启和生日卡片",
+      "purpose": "信封开启和生日卡片"
+    },
+    {
+      "section_id": "s2",
+      "title": "原生日口令键盘与错误反馈",
+      "purpose": "原生日口令键盘与错误反馈"
+    },
+    {
+      "section_id": "s3",
+      "title": "庆祝揭幕和纸屑",
+      "purpose": "庆祝揭幕和纸屑"
+    },
+    {
+      "section_id": "s4",
+      "title": "三个礼物入口与照片/蜡烛/信件弹窗",
+      "purpose": "三个礼物入口与照片/蜡烛/信件弹窗"
+    },
+    {
+      "section_id": "s5",
+      "title": "原鼠标和触摸粒子效果",
+      "purpose": "原鼠标和触摸粒子效果"
+    }
+  ],
+  "responsive": {
+    "desktop": "保持原居中430px手机卡片和932px高度上限",
+    "mobile": "保持原全屏手机布局、触摸粒子与弹窗"
+  },
+  "functionality_hint": "保留原生日单页的信封、生日口令、庆祝揭幕、礼物中心及照片/蛋糕/信件弹窗，保留全部原数据和交互，不增加场景、页面或后端。",
+  "visual_hint": "保持原精确Theme、纸张/波点/条纹CSS、字体和动画",
+  "user_intent": "完整源码兼容转换，保留当前10个原生snapshot和页内业务",
+  "not_owned": [
+    "New scenes or pages",
+    "Real authentication backend",
+    "New media",
+    "Browser or AI editing tests"
+  ]
+}

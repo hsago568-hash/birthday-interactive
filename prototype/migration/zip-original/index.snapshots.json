@@ -1,0 +1,112 @@
+{
+  "page": "index",
+  "snapshots": [
+    {
+      "id": "index-baseline-scene1",
+      "name": "Scene 1 - Envelope (Baseline)",
+      "purpose": "Verify initial page load: envelope closed, unopened state. Review closed-envelope visual hierarchy and CTA.",
+      "priority": "p0",
+      "state": {
+        "currentScene": 1,
+        "isEnvelopeOpen": false,
+        "activeModal": null
+      }
+    },
+    {
+      "id": "index-scene1-open",
+      "name": "Scene 1 - Envelope Open",
+      "purpose": "Verify envelope open animation and birthday card reveal. Test flap rotation and card slide-up animation sequence.",
+      "priority": "p1",
+      "state": {
+        "currentScene": 1,
+        "isEnvelopeOpen": true,
+        "activeModal": null
+      }
+    },
+    {
+      "id": "index-scene2-passcode",
+      "name": "Scene 2 - Passcode Entry",
+      "purpose": "Verify passcode input UI (keypad, indicator dots). Test digit entry flow and visual feedback.",
+      "priority": "p0",
+      "state": {
+        "currentScene": 2,
+        "activeModal": null
+      }
+    },
+    {
+      "id": "index-scene3-reveal",
+      "name": "Scene 3 - Birthday Reveal",
+      "purpose": "Verify congratulations message and confetti trigger. Review delayed button appearance and text hierarchy.",
+      "priority": "p1",
+      "state": {
+        "currentScene": 3,
+        "activeModal": null
+      }
+    },
+    {
+      "id": "index-scene4-hub-baseline",
+      "name": "Scene 4 - Gift Hub (Baseline)",
+      "purpose": "Verify hub layout with three gift cards (photos, cake, letter). Review card positioning, badge counts, and base animation.",
+      "priority": "p0",
+      "state": {
+        "currentScene": 4,
+        "activeModal": null
+      }
+    },
+    {
+      "id": "index-scene4-modal-photos",
+      "name": "Scene 4 - Photos Modal Open",
+      "purpose": "Verify photos carousel slides in from bottom. Review scroll controls, polaroid rotation, and lightbox integration.",
+      "priority": "p1",
+      "state": {
+        "currentScene": 4,
+        "activeModal": "photos"
+      }
+    },
+    {
+      "id": "index-scene4-modal-cake",
+      "name": "Scene 4 - Cake Modal Open",
+      "purpose": "Verify cake with lit candles rendered. Review individual candle click interaction, flame animation, and all-blow (spacebar) mechanic.",
+      "priority": "p1",
+      "state": {
+        "currentScene": 4,
+        "activeModal": "cake",
+        "candlesLit": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "index-scene4-modal-cake-blown",
+      "name": "Scene 4 - Cake Modal (All Candles Blown)",
+      "purpose": "Verify all candles extinguished state. Review confetti trigger, success message appearance, and smoke animation.",
+      "priority": "p1",
+      "state": {
+        "currentScene": 4,
+        "activeModal": "cake",
+        "candlesLit": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": "index-scene4-modal-letter",
+      "name": "Scene 4 - Letter Modal Open",
+      "purpose": "Verify letter typewriter animation and skip button. Review full-display state after animation completes.",
+      "priority": "p1",
+      "state": {
+        "currentScene": 4,
+        "activeModal": "letter"
+      }
+    }
+  ],
+  "_zkStateBundleSha256": "3943bb92f8db7da55705e943f4592f4b92430f3ad1f3a424a603a0ab476a92ef"
+}

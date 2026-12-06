@@ -1,0 +1,75 @@
+{
+  "changed_files": [
+    "prototype/delivery/artifacts/page-plan.json",
+    "prototype/src/data/store.json",
+    "prototype/src/pages/index/source/index.tsx",
+    "prototype/src/pages/index/dist/index.html"
+  ],
+  "delivery_plan": {
+    "current_stage": "index",
+    "path": "prototype/delivery/artifacts/page-plan.json"
+  },
+  "delivery_review": {
+    "acceptance": {
+      "actual_source_sha256": "b40151ae0aba6e4bd510dd22facd2294667f5bd96da6f03fedca2c702fa7112f",
+      "evidence_kind": "source_diff_review_and_build",
+      "review": {
+        "preserve_passed": true,
+        "reason": "Compiled edit accepted without blocking LLM diff review",
+        "source_sha256": "bd8552024c8cfe890281c905127dcdac396459e0d9cf0149a47a5ea29a59e616",
+        "target_passed": true
+      },
+      "scope_passed": true,
+      "target_passed": true,
+      "unexpected_paths": []
+    },
+    "builds": {
+      "behavior_checks": {
+        "index": []
+      },
+      "complete": true,
+      "errors": [],
+      "stale_page_ids": []
+    },
+    "complete": true,
+    "contract": "compact_v1",
+    "edit_id": "c0dfc3c5468d6b46920be69aa0edb4a0800024cd306608aca62f9fa60eea5170",
+    "evidence_kind": "source_and_build",
+    "plan_path": "prototype/delivery/artifacts/page-plan.json",
+    "qualification_kind": "independent_edit_v1",
+    "qualified_page_ids": [
+      "index"
+    ]
+  },
+  "delivery_summary": {
+    "delivered": 1,
+    "failed": 0,
+    "planned": 1,
+    "status": "complete"
+  },
+  "mark_ready": {
+    "publish_step_id": "publish_prototype_dist",
+    "route_path": "/",
+    "stage_id": "index",
+    "status": "passed",
+    "summary": "prototype dist package assembled and validated by mark_prototype_stage_ready"
+  },
+  "page_stages": [
+    {
+      "id": "index",
+      "page_id": "index",
+      "path": "/",
+      "status": "online"
+    }
+  ],
+  "routes": [
+    "/"
+  ],
+  "stage_verification": {
+    "plan_path": "prototype/delivery/artifacts/page-plan.json",
+    "receipt_path": "prototype/delivery/artifacts/receipt.json",
+    "route_path": "/",
+    "stage_id": "index",
+    "status": "passed"
+  }
+}

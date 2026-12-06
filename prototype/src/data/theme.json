@@ -1,0 +1,206 @@
+{
+  "colors": {
+    "brand-primary": "hsl(350 78% 88%)",
+    "brand-accent": "hsl(45 90% 61%)",
+    "surface-base": "hsl(30 50% 94%)",
+    "surface-raised": "hsl(0 0% 100%)",
+    "surface-muted": "hsl(349 71% 88%)",
+    "text-primary": "hsl(14 25% 28%)",
+    "text-secondary": "hsl(212 11% 72%)",
+    "text-disabled": "hsl(30 20% 70%)",
+    "border-subtle": "hsl(30 25% 85%)",
+    "border-strong": "hsl(14 25% 28%)",
+    "border-white": "hsl(0 0% 100%)",
+    "semantic-success": "hsl(153 58% 81%)",
+    "semantic-warning": "hsl(45 90% 61%)",
+    "semantic-error": "hsl(350 78% 88%)",
+    "semantic-mint": "hsl(153 58% 81%)",
+    "semantic-lavender": "hsl(282 39% 80%)"
+  },
+  "fontSize": {
+    "caption": [
+      "13px",
+      {
+        "lineHeight": "1.4",
+        "letterSpacing": "0.02em",
+        "fontWeight": "400"
+      }
+    ],
+    "body": [
+      "16px",
+      {
+        "lineHeight": "1.6",
+        "letterSpacing": "0em",
+        "fontWeight": "400"
+      }
+    ],
+    "body-lg": [
+      "20px",
+      {
+        "lineHeight": "1.5",
+        "letterSpacing": "0em",
+        "fontWeight": "400"
+      }
+    ],
+    "h3": [
+      "25px",
+      {
+        "lineHeight": "1.3",
+        "letterSpacing": "0em",
+        "fontWeight": "500"
+      }
+    ],
+    "h2": [
+      "31px",
+      {
+        "lineHeight": "1.2",
+        "letterSpacing": "-0.01em",
+        "fontWeight": "600"
+      }
+    ],
+    "h1": [
+      "39px",
+      {
+        "lineHeight": "1.1",
+        "letterSpacing": "-0.01em",
+        "fontWeight": "800"
+      }
+    ],
+    "display": [
+      "61px",
+      {
+        "lineHeight": "1.0",
+        "letterSpacing": "-0.02em",
+        "fontWeight": "900"
+      }
+    ]
+  },
+  "fontFamily": {
+    "display": [
+      "Anton",
+      "ui-sans-serif",
+      "Impact",
+      "sans-serif"
+    ],
+    "body": [
+      "DM Serif Text",
+      "ui-serif",
+      "Georgia",
+      "serif"
+    ],
+    "zh": [
+      "jfOpenHuninn",
+      "PingFang SC",
+      "Hiragino Sans GB",
+      "Microsoft YaHei",
+      "sans-serif"
+    ],
+    "_zh_source": {
+      "provider": "emfont",
+      "fontId": "jfOpenHuninn",
+      "css_url": "https://font.emtech.cc/css/jfOpenHuninn",
+      "weight_url": "https://font.emtech.cc/css/jfOpenHuninn/400",
+      "license": "OFL-1.1",
+      "weights_used": [
+        400
+      ],
+      "rationale": "粉圆体（jfOpenHuninn）圆润且略带手写质感，完美契合手工剪贴簿和可爱的品牌关键词，同时避免了标准黑体的死板。"
+    }
+  },
+  "spacing": {
+    "micro": "4px",
+    "tight": "8px",
+    "snug": "12px",
+    "base": "16px",
+    "comfortable": "24px",
+    "loose": "32px",
+    "section": "64px",
+    "section-y": "96px",
+    "macro": "128px",
+    "stack-sm": "24px",
+    "stack-md": "32px",
+    "stack-lg": "64px"
+  },
+  "borderRadius": {
+    "none": "0px",
+    "sm": "4px",
+    "md": "8px",
+    "lg": "12px",
+    "xl": "16px",
+    "full": "9999px"
+  },
+  "boxShadow": {
+    "sticker": "2px 2px 0px hsl(14 25% 28%)",
+    "card-subtle": "0 4px 12px hsla(14, 25%, 28%, 0.08)",
+    "card-hover": "0 8px 16px hsla(14, 25%, 28%, 0.12)",
+    "none": "none"
+  },
+  "_type_scale_ratio": {
+    "ratio": 1.25,
+    "ratio_name": "Major Third",
+    "body_px": 16,
+    "steps": {
+      "caption": -1,
+      "body": 0,
+      "body-lg": 1,
+      "h3": 2,
+      "h2": 3,
+      "h1": 4,
+      "display": 6
+    },
+    "rounded_px": {
+      "caption": 13,
+      "body": 16,
+      "body-lg": 20,
+      "h3": 25,
+      "h2": 31,
+      "h1": 39,
+      "display": 61
+    },
+    "notes": "采用 1.25 Major Third 比例，适合移动端兼顾正文阅读（手写信场景）与大字号标题（展示爆发场景）的层次跳跃需求。"
+  },
+  "_spacing_rhythm": {
+    "base_px": 8,
+    "allowed_multipliers": [
+      0.5,
+      1,
+      1.5,
+      2,
+      3,
+      4,
+      6,
+      8,
+      12,
+      16,
+      20,
+      24
+    ],
+    "tokens": {
+      "spacing-micro": 4,
+      "spacing-tight": 8,
+      "spacing-snug": 12,
+      "spacing-base": 16,
+      "spacing-comfortable": 24,
+      "spacing-loose": 32,
+      "spacing-section": 64,
+      "spacing-section-y": 96,
+      "spacing-macro": 128,
+      "spacing-stack-sm": 24,
+      "spacing-stack-md": 32,
+      "spacing-stack-lg": 64
+    }
+  },
+  "layoutMode": "HYBRID",
+  "_pre_emit_scores": {
+    "P": 5,
+    "H": 5,
+    "E": 5,
+    "S": 5,
+    "R": 5,
+    "V": 5,
+    "R_prime": 5,
+    "mean": 5,
+    "attempts": 1,
+    "notes": "完全符合参考方向的要求：具有强烈个性的 Pastel 复古剪贴簿配色；字体组合（粗实无衬线显示 + 过渡期衬线正文）强化了拼贴感；避免了一切 AI 赛博或常规应用排版的陈词滥调。"
+  }
+}
